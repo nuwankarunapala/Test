@@ -1,0 +1,14 @@
+{
+  "name": "fuelpass-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:edge": "playwright test --project=\"Microsoft Edge\"",
+    "test:edge:headed": "playwright test --project=\"Microsoft Edge\" --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "dotenv": "^16.4.5"
+  }
+}
