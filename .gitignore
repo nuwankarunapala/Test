@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/
+.env
+artifacts/*.png
+artifacts/*.jpg
+artifacts/*.jpeg
+artifacts/*.webp
+artifacts/*.svg
